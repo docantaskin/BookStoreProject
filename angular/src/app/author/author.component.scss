@@ -1,0 +1,9 @@
+.actions-column {
+  width: 200px;
+}
+
+/* Modal arka plan gösterimi için */
+.modal.show.d-block {
+  display: block;
+  background-color: rgba(0, 0, 0, 0.5);
+}
