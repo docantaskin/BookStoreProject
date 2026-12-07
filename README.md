@@ -58,4 +58,4 @@ dotnet test
 
 ## Lisans
 
-Henüz bir lisans eklenmemiştir.
+[MIT](LICENSE)
